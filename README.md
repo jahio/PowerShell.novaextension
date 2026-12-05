@@ -1,9 +1,20 @@
-# PowerShell for Nova
+# PowerShell for Nova (Deprecated)
+
+**This extension is no longer maintained.** Please be advised that the author has not maintained this extension.
+Instead, it may be worth your while to evaluate the [Kainor PowerShell Extension](https://extensions.panic.com/extensions/kainorllc/kainorllc.PowerShell/) which has more features and, as of December 2026, has been more recently updated.
+
+> See [here](https://github.com/jahio/PowerShell.novaextension/issues/1) for the GitHub issue thread that sparked this deprecation decision.
+> See the [Kainor PowerShell Extension Source Code](https://github.com/Kainor-LLC/nova-powershell) for more details. Note that the link herein is current as of Dec 2026, but do see the official extension page for up-to-date links to source, terms, and other related resources.
+
+The original extension is still here for those using it, in hopes of not creating issues unnecessarily. The original
+readme contents are preserved below.
+
+`~` - `~` - `~`
 
 This extension enables **syntax highlighting** for [PowerShell](https://github.com/powershell/powershell) in Panic's
 [Nova](https://nova.app) text editor.
 
-![screenshot](Images/extension/PowerShell.png)
+![screenshot](https://github.com/jahio/PowerShell.novaextension/blob/main/Images/extension/PowerShell.png)
 
 ## THIS IS A WORK IN PROGRESS AND MAY NOT BE FULLY SUITABLE FOR YOUR NEEDS
 
