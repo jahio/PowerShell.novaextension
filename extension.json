@@ -1,9 +1,9 @@
 {
   "identifier": "io.jah.PowerShell",
-  "name": "PowerShell",
+  "name": "PowerShell (Deprecated)",
   "organization": "jah.io",
   "description": "Syntax Highlighting for the PowerShell Scripting Language (.ps1, .psd1, .psm1, etc.)",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "categories": ["languages"],
   "bugs": "https://github.com/jahio/PowerShell.novaextension/issues"
 }
